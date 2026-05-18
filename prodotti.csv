@@ -1,0 +1,21 @@
+prodotto_id,nome,brand,categoria,prezzo,stock,descrizione
+PROD-001,Laptop Dell XPS,Dell,Computer,1199.99,15,Laptop ultrabook con display InfinityEdge e processore Intel Core i7
+PROD-002,Mouse Logitech MX,Logitech,Periferiche,89.99,42,Mouse wireless ergonomico con tracciamento avanzato
+PROD-003,Tastiera Meccanica,Keychron,Periferiche,149.99,28,Tastiera meccanica RGB con switch hot-swappable
+PROD-004,Monitor LG 27",LG,Monitor,399.99,12,Monitor 4K UHD IPS da 27 pollici con HDR10
+PROD-005,Cuffie Sony WH-1000,Sony,Audio,279.99,8,Cuffie wireless con cancellazione del rumore premium
+PROD-006,Webcam Logitech C920,Logitech,Periferiche,99.99,35,Webcam Full HD 1080p con doppio microfono
+PROD-007,SSD Samsung 1TB,Samsung,Storage,129.99,50,SSD NVMe PCIe 4.0 con velocità di lettura 7000MB/s
+PROD-008,Hub USB-C 7 porte,Anker,Accessori,59.99,60,Hub multiporta con USB-C Power Delivery e HDMI
+PROD-009,Stampante HP LaserJet,HP,Stampanti,349.99,7,Stampante laser monocromatica con duplex automatico
+PROD-010,Tablet iPad Air,Apple,Tablet,749.99,10,Tablet con chip M1 e display Liquid Retina da 10.9"
+PROD-011,Smartphone Samsung S24,Samsung,Smartphone,899.99,18,Smartphone Galaxy S24 con AI integrata
+PROD-012,Caricatore GaN 65W,UGREEN,Accessori,45.99,75,Caricatore rapido GaN III con 3 porte USB-C
+PROD-013,Router WiFi 6,TP-Link,Networking,199.99,22,Router WiFi 6 dual-band con velocità fino a 1.8Gbps
+PROD-014,Microfono Blue Yeti,Blue,Audio,129.99,14,Microfono USB condensatore con 4 pattern polari
+PROD-015,Dock Station Thunderbolt,Caldigit,Docking,249.99,6,Dock Thunderbolt 4 con 5 porte e alimentazione 100W
+PROD-016,Scheda Video RTX 4060,NVIDIA,Componenti,449.99,9,Scheda grafica con ray tracing e DLSS 3
+PROD-017,Ram DDR5 32GB,Corsair,Componenti,89.99,32,Kit da 32GB DDR5 5600MHz per desktop gaming
+PROD-018,Alimentatore 850W,Corsair,Componenti,139.99,17,Alimentatore modulare 80 Plus Gold da 850W
+PROD-019,Case ATX Fractal,Fractal Design,Componenti,119.99,21,Case mid-tower con pannello in vetro temperato
+PROD-020,Tappetino XL RGB,Razer,Periferiche,39.99,45,Tappetino mouse XXL con illuminazione RGB personalizzabile

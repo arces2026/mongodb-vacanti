@@ -1,0 +1,21 @@
+utente_id,name,surname,age,roles,city,email
+USR-001,Luca,Ferretti,34,"[admin,editor]",Milano,luca.ferretti@mail.it
+USR-002,Sofia,Martini,28,"[viewer]",Roma,sofia.martini@webnet.it
+USR-003,Marco,Russo,45,"[admin]",Torino,marco.russo@infosys.com
+USR-004,Giulia,Conti,31,"[editor,viewer]",Napoli,giulia.conti@techmail.it
+USR-005,Alessandro,Bianchi,52,"[admin,moderator]",Firenze,a.bianchi@florentech.it
+USR-006,Valentina,Ricci,26,"[viewer]",Bologna,valentina.ricci@studmail.it
+USR-007,Davide,Esposito,39,"[editor]",Palermo,davide.esposito@sicilyweb.it
+USR-008,Chiara,Lombardi,33,"[editor,moderator]",Genova,chiara.lombardi@portmail.it
+USR-009,Francesco,Mancini,47,"[admin,editor]",Venezia,f.mancini@adrianet.it
+USR-010,Elisa,Romano,22,"[viewer]",Bari,elisa.romano@apuliatech.it
+USR-011,Matteo,Galli,36,"[moderator]",Verona,matteo.galli@veronanet.it
+USR-012,Anna,Colombo,29,"[editor]",Trieste,anna.colombo@fvgmail.it
+USR-013,Simone,Fontana,41,"[admin]",Cagliari,simone.fontana@sardiniadev.it
+USR-014,Beatrice,Serra,27,"[viewer,editor]",Catania,beatrice.serra@etnaweb.it
+USR-015,Lorenzo,Moretti,55,"[admin,moderator,editor]",Perugia,l.moretti@umbriatech.it
+USR-016,Federica,Caruso,30,"[viewer]",Reggio Calabria,federica.caruso@rcmail.it
+USR-017,Gianluca,De Luca,43,"[editor,moderator]",Brescia,g.deluca@brescianet.it
+USR-018,Paola,Ferrari,38,"[admin]",Modena,paola.ferrari@motorvalley.it
+USR-019,Riccardo,Santoro,24,"[viewer]",Lecce,riccardo.santoro@salentomail.it
+USR-020,Marta,Bruno,35,"[editor]",Padova,marta.bruno@padovatech.it

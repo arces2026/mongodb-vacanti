@@ -1,0 +1,21 @@
+ordine_id,utente_id,prodotto,quantità,prezzo_unitario,totale,stato,data_ordine
+ORD-001,USR-003,Laptop Dell XPS,1,1199.99,1199.99,spedito,2025-01-04
+ORD-002,USR-007,Mouse Logitech MX,2,89.99,179.98,consegnato,2025-01-07
+ORD-003,USR-012,Tastiera Meccanica,1,149.99,149.99,in lavorazione,2025-01-09
+ORD-004,USR-001,Monitor LG 27",1,399.99,399.99,spedito,2025-01-11
+ORD-005,USR-015,Cuffie Sony WH-1000,1,279.99,279.99,consegnato,2025-01-13
+ORD-006,USR-008,Webcam Logitech C920,3,99.99,299.97,annullato,2025-01-15
+ORD-007,USR-019,SSD Samsung 1TB,2,129.99,259.98,consegnato,2025-01-17
+ORD-008,USR-004,Hub USB-C 7 porte,1,59.99,59.99,in lavorazione,2025-01-19
+ORD-009,USR-011,Stampante HP LaserJet,1,349.99,349.99,spedito,2025-01-21
+ORD-010,USR-016,Tablet iPad Air,1,749.99,749.99,consegnato,2025-01-23
+ORD-011,USR-002,Smartphone Samsung S24,1,899.99,899.99,in lavorazione,2025-01-25
+ORD-012,USR-014,Caricatore GaN 65W,4,45.99,183.96,consegnato,2025-01-27
+ORD-013,USR-006,Router WiFi 6,1,199.99,199.99,spedito,2025-01-29
+ORD-014,USR-018,Microfono Blue Yeti,1,129.99,129.99,annullato,2025-02-01
+ORD-015,USR-009,Dock Station Thunderbolt,1,249.99,249.99,consegnato,2025-02-03
+ORD-016,USR-020,Scheda Video RTX 4060,1,449.99,449.99,spedito,2025-02-05
+ORD-017,USR-005,Ram DDR5 32GB,2,89.99,179.98,in lavorazione,2025-02-07
+ORD-018,USR-013,Alimentatore 850W,1,139.99,139.99,consegnato,2025-02-09
+ORD-019,USR-010,Case ATX Fractal,1,119.99,119.99,spedito,2025-02-11
+ORD-020,USR-017,Tappetino XL RGB,3,39.99,119.97,consegnato,2025-02-13
